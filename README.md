@@ -1,4 +1,15 @@
-# Yuriy Yefimenko — Portfolio
+| **Clarity Lab** | An interactive environment for clear thinking: structure your reasoning, find hidden assumptions, refine your position through Socratic questions. | In planning |
+
+## Focus Areas
+
+- **Web Development** — websites and web apps
+- **AI Automation** — automating business processes with AI and n8n
+- **Personal Projects** — digital products and creative work
+
+## Contact
+
+- Website: [onmyway-chi.vercel.app](https://onmyway-chi.vercel.app/)
+- GitHub: [vavy831-debug](https://github.com/vavy831-debug)# Yuriy Yefimenko — Portfolio
 
 Web development, AI automation and digital products.
 
