@@ -2,7 +2,7 @@
 
 Web development, AI automation and digital products.
 
-🌐 **Main website:** [onmyway-chi.vercel.app](https://onmyway-chi.vercel.app/)
+🌐 **Main website:** [imonmyway.vercel.app](https://imonmyway.vercel.app/)
 
 ## About Me
 
@@ -22,7 +22,7 @@ I'm building a career in web development and AI automation. My focus is on creat
 | **The Journey to Oneself** | An educational long-read on how humans became self-aware, from early cave art to the three waves of psychotherapy. Includes a timeline and a filterable book catalog. | [Live](https://thejourneytooneself.netlify.app/) |
 | **ACT & CBT Practice** | Interactive tools for self-reflection: an ACT hexaflex model and a CBT thought diary. Entries are stored locally in the browser and never sent to a server. | [Live](https://starlit-snickerdoodle-1626d9.netlify.app/) |
 | **CBT Library** | A searchable catalog of Russian-language books on cognitive behavioral therapy, with topic filters and "start here" picks. | [Live](https://mylibrary7.netlify.app/) |
-| **Laboratoriya Myshleniya** | A project on psychology, self-knowledge and developing thinking. | [Repo](https://github.com/vavy831-debug/laboratoriya-myshleniya) |
+| **Laboratoriya Myshleniya** | A Russian-language self-reflection tool that examines real-world circumstances alongside possible cognitive distortions. It offers practical next steps and an AI follow-up dialogue. Built with JavaScript, Vercel Functions and Gemini. | [Live](https://laboratoriya-myshleniya.vercel.app/) · [Repo](https://github.com/vavy831-debug/laboratoriya-myshleniya) |
 | **Clarity Lab** | An interactive environment for clear thinking: structure your reasoning, find hidden assumptions, refine your position through Socratic questions. | In planning |
 
 ## Focus Areas
@@ -33,5 +33,5 @@ I'm building a career in web development and AI automation. My focus is on creat
 
 ## Contact
 
-- Website: [onmyway-chi.vercel.app](https://onmyway-chi.vercel.app/)
+- Website: [imonmyway.vercel.app](https://imonmyway.vercel.app/)
 - GitHub: [vavy831-debug](https://github.com/vavy831-debug)
