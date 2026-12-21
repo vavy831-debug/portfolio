@@ -22,7 +22,7 @@ I'm building a career in web development and AI automation. My focus is on creat
 | **The Journey to Oneself** | A Russian-language journal on self-knowledge, philosophy and psychotherapy, with three chapters and a searchable book catalog. | [Live](https://thejourneytooneself.vercel.app/) |
 | **ACT & CBT Practice** | Interactive tools for self-reflection: an ACT hexaflex model and a CBT thought diary. Entries are stored locally in the browser and never sent to a server. | [Live](https://gexoflex-smer.vercel.app/) |
 | **CBT Library** | A searchable catalog of Russian-language books on cognitive behavioral therapy, with topic filters and "start here" picks. | [Live](https://mylibrary7.netlify.app/) |
-| **Laboratoriya Myshleniya** | A Russian-language self-reflection tool that examines real-world circumstances alongside possible cognitive distortions. It offers practical next steps and an AI follow-up dialogue. Built with JavaScript, Vercel Functions and Gemini. | [Live](https://laboratoriya-myshleniya.vercel.app/) · [Repo](https://github.com/vavy831-debug/laboratoriya-myshleniya) |
+| **Laboratoriya Myshleniya** | A Russian-language self-reflection tool that examines real-world circumstances alongside possible cognitive distortions. It offers practical next steps and an AI follow-up dialogue. Built with JavaScript, Vercel Functions and Gemini. | [Open Thinking Lab](https://laboratoriya-myshleniya.vercel.app/) |
 | **Clarity Lab** | An interactive environment for clear thinking: structure your reasoning, find hidden assumptions, refine your position through Socratic questions. | In planning |
 
 ## Focus Areas
