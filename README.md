@@ -23,7 +23,7 @@ I'm building a career in web development and AI automation. My focus is on creat
 | **ACT & CBT Practice** | Interactive tools for self-reflection: an ACT hexaflex model and a CBT thought diary. Entries are stored locally in the browser and never sent to a server. | [Live](https://gexoflex-smer.vercel.app/) |
 | **CBT Library** | A searchable catalog of Russian-language books on cognitive behavioral therapy, with topic filters and "start here" picks. | [Live](https://mylibrary7.netlify.app/) |
 | **Laboratoriya Myshleniya** | A Russian-language self-reflection tool that examines real-world circumstances alongside possible cognitive distortions. It offers practical next steps and an AI follow-up dialogue. Built with JavaScript, Vercel Functions and Gemini. | [Open Thinking Lab](https://laboratoriya-myshleniya.vercel.app/) |
-| **Na Kryshe (On the Rooftop)** | An atmospheric interactive space for self-reflection: explore a night city and a distant planet, mix ambient sounds, write in a private local journal and take a quiet breathing pause. Built with Next.js, TypeScript and Framer Motion. | [Live](https://na-kryshe.vercel.app/) |
+| **Na Orbite (In Orbit)** | An atmospheric interactive space for self-reflection: guide a glowing spirit around a distant planet, explore a night city, mix ambient sounds, write in a local journal and take a quiet breathing pause. Built with Next.js, TypeScript and Framer Motion. | [Live](https://na-kryshe.vercel.app/) |
 | **Clarity Lab** | An interactive environment for clear thinking: structure your reasoning, find hidden assumptions, refine your position through Socratic questions. | In planning |
 
 ## Focus Areas
