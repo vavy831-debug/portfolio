@@ -19,6 +19,7 @@ I'm building a career in web development and AI automation. My focus is on creat
 | Project | Description | Link |
 |---------|-------------|------|
 | **Main website** | My personal business-card site: craft, philosophy, literature, poetry and projects. Custom dark design, in Russian. | [Live](https://imonmyway.vercel.app/) |
+| **Kurs na Itaku (Course for Ithaca)** | A Russian-language collection of 17 essays on men’s health, relationships and personal responsibility. Readers can search a literary guide, bookmark chapters and export private reflections. Built with HTML, CSS and JavaScript. | [Live](https://na-itaku.vercel.app/) |
 | **The Journey to Oneself** | A Russian-language journal on self-knowledge, philosophy and psychotherapy, with three chapters and a searchable book catalog. | [Live](https://thejourneytooneself.vercel.app/) |
 | **ACT & CBT Practice** | Interactive tools for self-reflection: an ACT hexaflex model and a CBT thought diary. Entries are stored locally in the browser and never sent to a server. | [Live](https://gexoflex-smer.vercel.app/) |
 | **CBT Library** | A searchable catalog of Russian-language books on cognitive behavioral therapy, with topic filters and "start here" picks. | [Live](https://mylibrary7.netlify.app/) |
